@@ -1,3 +1,5 @@
+# Prepare a Local DataStax Enterprise Cluster with CCM
+
 1. Download and install [CCM][ccm-github]. Read more about CCM on [DataStax Developer Blog][ccm-devblog] and [Planet Cassandra][ccm-planet].
 2. Use CCM to create a cluster with one node, and start the cluster.
 
