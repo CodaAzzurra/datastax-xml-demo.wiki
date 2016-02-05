@@ -1,1 +1,1 @@
-Welcome to the datastax-xml-demo wiki!
+![DataStax](http://www.datastax.com/wp-content/themes/datastax-2014-08/images/branding/Mockup_DataStax_Branding_content_1.jpg)
