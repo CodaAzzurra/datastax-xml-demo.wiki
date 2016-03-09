@@ -16,7 +16,7 @@ In this case, the movie XML files are all small, with none larger than 4KB. This
 
 Were the XML files to grow significantly larger, then we should consider changing the model. A single column value may not be larger than 2GB, but a practical guideline is to keep single column values smaller than 10MB. Jorge Bay Gondra, a software engineer at DataStax, explains more precisely on [Stack Overflow]( http://stackoverflow.com/a/28898762).
 
-For our hypothetical case, with XML files larger than 10MB, we might replace the `source_bytes` column with a `file_location` column containing a link to the source data on S3 (or the local file system, or a SAN).
+For our specific hypothetical case, with XML files larger than 10MB, we might replace the `source_bytes` column with a `file_location` column containing a link to the source data on S3 (or the local file system, or a SAN).
 
 ## Why do we store the XML source data in Cassandra as a blob (and not as text)?
 This choice was somewhat arbitrary. Both `blob` and `text` would work fine in this case.
