@@ -5,6 +5,7 @@
 
 		~:ccm danielcohen$ ccm create -v 4.8.4 --dse XmlDemo484 --dse-username your@email.com --dse-password YourPassword
 		~:ccm danielcohen$ ccm populate --nodes 1
+		~:ccm danielcohen$ ccm node1 setworkload solr
 		~:ccm danielcohen$ ccm start
 3. Check the status to confirm your cluster is operational.
 
